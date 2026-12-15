@@ -1,4 +1,4 @@
-<img width="793" height="962" alt="Captura de tela 2026-12-15 154634" src="https://github.com/user-attachments/assets/9a50f6cc-1045-4fd8-856a-04e26a219e78" /># DIO Agent na Prática
+DIO Agent na Prática
 
 Desafio de Projeto da [DIO](https://dio.me): usando as skills do dioAgent para estudar, praticar e planejar, carreira.
 
